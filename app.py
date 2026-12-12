@@ -101,6 +101,8 @@ with title:
 
 # HERO SECTION AND FOUNDER PHOTO
 
+# HERO SECTION AND FOUNDER PHOTO
+
 intro, photo = st.columns([3, 2])
 
 with intro:
@@ -112,15 +114,6 @@ with intro:
         Explore AI agents and automation — one step at a time.</p>
     </div>
     """, unsafe_allow_html=True)
-
-    st.subheader("G. Srilatha")
-    st.markdown("**Founder – SRI AI Academy**")
-    st.markdown("**Microsoft Certified**")
-
-    st.write(
-        "Making AI learning accessible through clear explanations "
-        "and practical applications."
-    )
 
     st.link_button(
         "Join the Masterclass",
@@ -134,6 +127,17 @@ with photo:
         use_container_width=True
     )
 
+    st.markdown("""
+    <div style="text-align:center; padding:15px;">
+        <h2 style="color:#10254d;">G. Srilatha</h2>
+        <p style="font-size:18px; color:#1456a5;">
+            <b>Founder – SRI AI Academy</b>
+        </p>
+        <p style="font-size:17px; color:#10254d;">
+            <b>Microsoft Certified</b>
+        </p>
+    </div>
+    """, unsafe_allow_html=True)
 
 # AI LEARNING BANNER
 
